@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Node.js
 
 # Logs
@@ -30,10 +29,10 @@ bower_components/
 .build/
 
 # Compiled binary addons (https://nodejs.org/api/addons.html)
-build/  
+build/
 
 # TypeScript v1 declaration files
-*.d.ts  
+*.d.ts
 
 # Optional npm cache directory
 .npm/
@@ -48,6 +47,3 @@ build/
 .vscode/
 node_modules
 dist
-=======
-node_modules
->>>>>>> devops-portfolio
